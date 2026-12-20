@@ -238,7 +238,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 5.3,
+              "score": 11.9,
               "value": 20
             }
           }
@@ -496,7 +496,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 18.1,
+              "score": 23.8,
               "value": 32
             }
           }
@@ -934,7 +934,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 63.8,
+              "score": 66.3,
               "value": 75
             }
           }
@@ -1354,7 +1354,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 44.7,
+              "score": 48.5,
               "value": 57
             }
           }
@@ -1684,7 +1684,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 17,
+              "score": 22.8,
               "value": 31
             }
           }
@@ -2560,7 +2560,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 69.1,
+              "score": 71.3,
               "value": 80
             }
           }
@@ -2583,7 +2583,7 @@
                 "value": -1
               },
               "school_count": {
-                "score": 63.2,
+                "score": 66.4,
                 "value": 16
               }
             }},
@@ -2601,7 +2601,7 @@
                 "value": -1
               },
               "school_count": {
-                "score": 49.9,
+                "score": 53.1,
                 "value": 6
               }
             }},
@@ -2619,7 +2619,7 @@
                 "value": -1
               },
               "school_count": {
-                "score": 45.9,
+                "score": 49.1,
                 "value": 3
               }
             }},
@@ -2637,7 +2637,7 @@
                 "value": -1
               },
               "school_count": {
-                "score": 45.9,
+                "score": 49.1,
                 "value": 3
               }
             }},
@@ -2655,7 +2655,7 @@
                 "value": -1
               },
               "school_count": {
-                "score": 51.2,
+                "score": 54.4,
                 "value": 7
               }
             }},
@@ -2673,7 +2673,7 @@
                 "value": -1
               },
               "school_count": {
-                "score": 49.9,
+                "score": 53.1,
                 "value": 6
               }
             }},
@@ -2691,7 +2691,7 @@
                 "value": -1
               },
               "school_count": {
-                "score": 47.2,
+                "score": 50.4,
                 "value": 4
               }
             }},
@@ -2709,7 +2709,7 @@
                 "value": -1
               },
               "school_count": {
-                "score": 59.2,
+                "score": 62.4,
                 "value": 13
               }
             }},
@@ -2727,7 +2727,7 @@
                 "value": -1
               },
               "school_count": {
-                "score": 49.9,
+                "score": 53.1,
                 "value": 6
               }
             }},
@@ -2745,7 +2745,7 @@
                 "value": -1
               },
               "school_count": {
-                "score": 43.2,
+                "score": 46.4,
                 "value": 1
               }
             }}
@@ -2764,7 +2764,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 53.2,
+              "score": 56.4,
               "value": 65
             }
           }
@@ -2788,7 +2788,7 @@
               },
               "school_count": {
                 "score": 0,
-                "value": 2
+                "value": 1
               }
             }},
             "우보면": {"indicators": {
@@ -2806,7 +2806,7 @@
               },
               "school_count": {
                 "score": 0,
-                "value": 2
+                "value": -1
               }
             }},
             "소보면": {"indicators": {
@@ -2824,7 +2824,7 @@
               },
               "school_count": {
                 "score": 0,
-                "value": 1
+                "value": -1
               }
             }},
             "삼국유사면": {"indicators": {
@@ -2842,7 +2842,7 @@
               },
               "school_count": {
                 "score": 0,
-                "value": 1
+                "value": -1
               }
             }},
             "산성면": {"indicators": {
@@ -2877,7 +2877,7 @@
                 "value": -1
               },
               "school_count": {
-                "score": 3.3,
+                "score": 10,
                 "value": 3
               }
             }},
@@ -2913,8 +2913,8 @@
                 "value": -1
               },
               "school_count": {
-                "score": 10,
-                "value": 4
+                "score": 0,
+                "value": 2
               }
             }}
           },
@@ -2933,7 +2933,7 @@
             },
             "school_count": {
               "score": 0,
-              "value": 15
+              "value": 8
             }
           }
         }
@@ -2954,7 +2954,7 @@
         },
         "school_count": {
           "score": 0,
-          "value": 484
+          "value": 477
         }
       }
     },
@@ -10120,8 +10120,8 @@
               "value": -1
             },
             "school_count": {
-              "score": 97,
-              "value": 98
+              "score": 93.9,
+              "value": 96
             }
           }
         },
@@ -11264,7 +11264,7 @@
         },
         "school_count": {
           "score": 0,
-          "value": 1417
+          "value": 1415
         }
       }
     },
@@ -11800,7 +11800,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 90.3,
+              "score": 93.3,
               "value": 65
             }
           }
@@ -12040,7 +12040,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 17.7,
+              "score": 18.3,
               "value": 20
             }
           }
@@ -12299,7 +12299,7 @@
             },
             "school_count": {
               "score": 100,
-              "value": 71
+              "value": 69
             }
           }
         },
@@ -12682,7 +12682,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 93.5,
+              "score": 96.7,
               "value": 67
             }
           }
@@ -12994,7 +12994,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 79,
+              "score": 81.7,
               "value": 58
             }
           }
@@ -13324,7 +13324,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 71,
+              "score": 73.3,
               "value": 53
             }
           }
@@ -13528,7 +13528,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 21,
+              "score": 21.7,
               "value": 22
             }
           }
@@ -13750,7 +13750,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 27.4,
+              "score": 28.3,
               "value": 26
             }
           }
@@ -14008,7 +14008,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 69.4,
+              "score": 71.7,
               "value": 52
             }
           }
@@ -14320,7 +14320,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 71,
+              "score": 73.3,
               "value": 53
             }
           }
@@ -14764,8 +14764,8 @@
               "value": -1
             },
             "school_count": {
-              "score": 80.6,
-              "value": 59
+              "score": 73.3,
+              "value": 53
             }
           }
         },
@@ -15004,7 +15004,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 48.4,
+              "score": 50,
               "value": 39
             }
           }
@@ -15027,8 +15027,8 @@
                 "value": -1
               },
               "school_count": {
-                "score": 61.6,
-                "value": 16
+                "score": 60,
+                "value": 15
               }
             }},
             "일광읍": {"indicators": {
@@ -15045,8 +15045,8 @@
                 "value": -1
               },
               "school_count": {
-                "score": 46.9,
-                "value": 5
+                "score": 44.3,
+                "value": 4
               }
             }},
             "철마면": {"indicators": {
@@ -15063,7 +15063,7 @@
                 "value": -1
               },
               "school_count": {
-                "score": 42.9,
+                "score": 41.4,
                 "value": 2
               }
             }},
@@ -15081,7 +15081,7 @@
                 "value": -1
               },
               "school_count": {
-                "score": 49.6,
+                "score": 48.6,
                 "value": 7
               }
             }},
@@ -15099,7 +15099,7 @@
                 "value": -1
               },
               "school_count": {
-                "score": 41.6,
+                "score": 40,
                 "value": 1
               }
             }},
@@ -15117,7 +15117,7 @@
                 "value": -1
               },
               "school_count": {
-                "score": 53.6,
+                "score": 52.9,
                 "value": 10
               }
             }}
@@ -15136,8 +15136,8 @@
               "value": -1
             },
             "school_count": {
-              "score": 51.6,
-              "value": 41
+              "score": 50,
+              "value": 39
             }
           }
         },
@@ -15376,7 +15376,7 @@
               "value": -1
             },
             "school_count": {
-              "score": 33.9,
+              "score": 35,
               "value": 30
             }
           }
@@ -15398,7 +15398,7 @@
         },
         "school_count": {
           "score": 0,
-          "value": 665
+          "value": 655
         }
       }
     }
